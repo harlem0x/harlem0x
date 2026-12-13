@@ -1,45 +1,82 @@
-### 👋 Olá, eu sou o Francisco Harlém!  
+<div align="center">
 
-[![facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/harlemnoronha.noronha)
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-harl%C3%A9m-7105bb240/)
-[![instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lifecode_404?igshid=OGQ5ZDc2ODk2ZA==)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Francisco%20Harl%C3%A9m&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Estudante+de+QA+%F0%9F%A7%AA;Testes+de+API+e+Performance;Desenvolvimento+Web" alt="Estudante de QA, testes de API e performance, desenvolvimento web" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-harl%C3%A9m-7105bb240/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lifecode_404)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/harlemnoronha.noronha)
+
+</div>
 
 ---
 
 ## 🚀 Sobre mim
-Sou apaixonado por tecnologia e inovação.  
-Atualmente estou aprendendo e desenvolvendo projetos voltados para **QA (Quality Assurance)**, além de aprofundar meus conhecimentos em **desenvolvimento web** (HTML, CSS, JavaScript).  
-Sempre em busca de novos desafios que me ajudem a crescer profissionalmente e pessoalmente.  
 
----
+Sou apaixonado por tecnologia e inovação. Estou me preparando para atuar com **QA (Quality Assurance)** e aprofundando meus conhecimentos em **desenvolvimento web**.
 
-## 📚 Atualmente estudando
-- 🧪 Testes de Software  
-- 📌 Postman (Testes de API)  
-- ⚡ Apache JMeter (Performance e Carga)  
-- 🌐 Desenvolvimento Web (HTML, CSS, JS)  
+- 🧪 Estudando **testes de software**
+- 🔌 Praticando **testes de API** com Postman
+- ⚡ Aprendendo **testes de performance e carga** com Apache JMeter
+- 🌐 Desenvolvendo com **HTML, CSS e JavaScript**
+- 🎯 Em busca de desafios para crescer profissionalmente e pessoalmente
 
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
 
-<div style="display: inline_block"><br/>
-  <img align="center" alt="html" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img align="center" alt="javascript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img align="center" alt="Git" src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white">
-  <img align="center" alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-  <img align="center" alt="JMeter" src="https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white">
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,postman" alt="HTML, CSS, JavaScript, Git, GitHub e Postman" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="Apache JMeter" />
+
+</div>
+
+<!--
+Quando tiver projetos para mostrar, apague esta linha e a do fechamento do comentário.
+
+---
+
+## 📂 Projetos em destaque
+
+| Projeto | O que faz | Ferramentas |
+|---|---|---|
+| [Nome do projeto](link) | Testes da API X, com casos positivos e negativos | Postman |
+| [Nome do projeto](link) | Teste de carga com relatório de resultados | JMeter |
+-->
+
+---
+
+## 🗺️ Minha trilha em QA
+
+| Etapa | Foco | Status |
+|---|---|---|
+| 🧪 Fundamentos de teste | Casos de teste e registro de bugs | 📖 Estudando |
+| 🔌 Testes de API | Postman | 📖 Estudando |
+| ⚡ Testes de performance | Apache JMeter | 📖 Estudando |
+| 🤖 Automação de testes | Automatizar testes repetitivos | 🎯 Próximo passo |
+
+---
+
+## 📊 Meu GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harlem0x&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harlem0x&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+
 </div>
 
 ---
 
-## 💡 Interesses
-- Desenvolvimento de sistemas web 🌐  
-- Automação de testes ⚙️  
-- Garantia de qualidade de software 🧪  
-- Aprender e compartilhar conhecimento 📚  
+<div align="center">
 
----
+⭐ Gostou? Me siga para acompanhar minha evolução!
 
-⭐ Se gostou, não esqueça de deixar um **follow** no meu perfil para acompanhar minha evolução!
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" />
+
+</div>
